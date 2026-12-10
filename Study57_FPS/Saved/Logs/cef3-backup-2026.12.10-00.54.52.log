@@ -1,0 +1,111 @@
+[1552:12324:1210/095331.411:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[1552:10660:1210/095331.577:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[1552:12324:1210/095331.642:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[1552:3644:1210/095334.393:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1552:9736:1210/095334.394:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1552:9736:1210/095334.396:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1552:9736:1210/095334.397:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1552:3644:1210/095334.725:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1552:3644:1210/095334.727:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1368:16044:1210/095334.880:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-CE5B9EF0B9778E664C7B530F8EA222D2 will be ignored
+[20220:7060:1210/095336.213:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20220:10740:1210/095336.246:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20220:10740:1210/095336.247:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20220:10740:1210/095336.247:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12436:6924:1210/095336.804:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095336.813:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095336.819:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095336.825:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12436:6924:1210/095336.825:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12436:6924:1210/095336.825:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20220:10740:1210/095336.825:WARNING:stun_port.cc(442)] Port[17b3000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.825:WARNING:stun_port.cc(442)] Port[17b3800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.825:WARNING:stun_port.cc(442)] Port[17b3c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12436:6924:1210/095336.858:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095336.858:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095336.858:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095336.859:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12436:6924:1210/095336.859:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12436:6924:1210/095336.859:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20220:10740:1210/095336.859:WARNING:stun_port.cc(442)] Port[17b3000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.859:WARNING:stun_port.cc(442)] Port[17b3800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.859:WARNING:stun_port.cc(442)] Port[17b3c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.859:WARNING:stun_port.cc(442)] Port[17b3000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.859:WARNING:stun_port.cc(442)] Port[17b3800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20220:10740:1210/095336.859:WARNING:stun_port.cc(442)] Port[17b3c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12436:6924:1210/095337.060:WARNING:net_errors_win.cc(119)] Unknown error 10055 mapped to net::ERR_FAILED
+[12436:6924:1210/095337.060:ERROR:socket_udp.cc(473)] Error when sending data in UDP socket: -2
+[12436:6924:1210/095337.107:WARNING:net_errors_win.cc(119)] Unknown error 10055 mapped to net::ERR_FAILED
+[12436:6924:1210/095337.108:WARNING:net_errors_win.cc(119)] Unknown error 10055 mapped to net::ERR_FAILED
+[12436:6924:1210/095337.109:WARNING:net_errors_win.cc(119)] Unknown error 10055 mapped to net::ERR_FAILED
+[20220:10740:1210/095337.572:ERROR:stun_port.cc(589)] UDP send of 20 bytes to host stun1.l.google.com:19302 (74.125.250.x:19302) failed with error 0: [0x00002745]
+[12436:6924:1210/095337.772:WARNING:net_errors_win.cc(119)] Unknown error 10055 mapped to net::ERR_FAILED
+[20220:10740:1210/095338.601:ERROR:stun_port.cc(589)] UDP send of 20 bytes to host stun1.l.google.com:19302 (74.125.250.x:19302) failed with error 0: [0x00002745]
+[1552:20108:1210/095338.781:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[1552:12324:1210/095339.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[1552:12324:1210/095339.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[1552:12324:1210/095339.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[1552:12324:1210/095339.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[1552:20108:1210/095339.778:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[20220:10740:1210/095340.603:ERROR:stun_port.cc(589)] UDP send of 20 bytes to host stun1.l.google.com:19302 (74.125.250.x:19302) failed with error 0: [0x00002745]
+[6800:20400:1210/095341.107:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:19196:1210/095341.144:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:19196:1210/095341.144:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:19196:1210/095341.145:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[1552:23832:1210/095341.228:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\GCM Store\Encryption: IO error: C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\GCM Store\Encryption/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[12436:6924:1210/095342.131:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095342.134:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095342.134:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095342.154:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095342.162:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12436:6924:1210/095342.162:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12436:6924:1210/095342.162:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[6800:19196:1210/095342.163:WARNING:stun_port.cc(442)] Port[1cdb000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095342.163:WARNING:stun_port.cc(442)] Port[1cdb800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095342.163:WARNING:stun_port.cc(442)] Port[1cdbc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12436:6924:1210/095342.169:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095342.169:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12436:6924:1210/095342.169:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12436:6924:1210/095342.169:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[6800:19196:1210/095342.169:WARNING:stun_port.cc(442)] Port[1cdb000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095342.169:WARNING:stun_port.cc(442)] Port[1cdb800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095342.169:WARNING:stun_port.cc(442)] Port[1cdbc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12436:6924:1210/095342.178:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095342.223:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095342.223:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095342.223:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[6800:19196:1210/095342.223:WARNING:stun_port.cc(442)] Port[1cdb000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095342.223:WARNING:stun_port.cc(442)] Port[1cdb800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095342.223:WARNING:stun_port.cc(442)] Port[1cdbc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[1552:10660:1210/095346.782:ERROR:sandbox_directory_database.cc(915)] SandboxDirectoryDatabase failed at: Init@storage\browser\file_system\sandbox_directory_database.cc:715 with error: IO error: C:\Users\ktc\Documents\UnrealStudy57_FPS\Study57_FPS\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[1552:10660:1210/095346.782:WARNING:sandbox_directory_database.cc(727)] Corrupted SandboxDirectoryDatabase detected. Attempting to repair.
+[6800:20400:1210/095348.378:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:20400:1210/095348.384:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:19196:1210/095348.467:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:19196:1210/095348.467:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6800:19196:1210/095348.468:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12436:6924:1210/095348.815:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095348.816:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095348.816:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095348.825:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095348.825:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12436:6924:1210/095348.825:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12436:6924:1210/095348.825:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[6800:19196:1210/095348.825:WARNING:stun_port.cc(442)] Port[1cdac00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095348.825:WARNING:stun_port.cc(442)] Port[1cdb400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095348.825:WARNING:stun_port.cc(442)] Port[18c7c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12436:6924:1210/095348.829:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095348.830:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12436:6924:1210/095348.830:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12436:6924:1210/095348.830:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[6800:19196:1210/095348.830:WARNING:stun_port.cc(442)] Port[1cdac00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095348.830:WARNING:stun_port.cc(442)] Port[1cdb400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095348.830:WARNING:stun_port.cc(442)] Port[18c7c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12436:6924:1210/095348.855:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[12436:6924:1210/095348.855:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095348.855:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12436:6924:1210/095348.855:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[6800:19196:1210/095348.856:WARNING:stun_port.cc(442)] Port[1cdac00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095348.856:WARNING:stun_port.cc(442)] Port[1cdb400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[6800:19196:1210/095348.856:WARNING:stun_port.cc(442)] Port[18c7c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[1552:12324:1210/095452.105:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
